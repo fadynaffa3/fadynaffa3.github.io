@@ -8,7 +8,7 @@
 
 ## About
 
-Senior Software Engineer and Technical Co-Founder with 13+ years of experience building and scaling enterprise products. Currently at Toptal, building agentic AI workflows, MCP servers and production LLM features, and doing security research with AI agents. Previously at Oyster, Sensor Tower, Contentful, and technical co-founder of ZenHR. I have led and mentored engineering teams of 10+ at ZenHR and Oyster.
+Senior Software Engineer and Technical Co-Founder with 13+ years of experience building and scaling enterprise products. Currently at Toptal, building agentic AI workflows, MCP servers and production LLM features, and doing security research with AI agents. Previously at Oyster, Sensor Tower, Contentful, and technical co-founder of ZenHR. I have led and mentored a team of 10+ engineers at ZenHR and a team of 3+ at Oyster.
 
 **Focus areas:** Ruby on Rails, GraphQL, PostgreSQL, Redis, Sidekiq, LLM integrations, AI agents and MCP servers, security research, payments (Stripe, PayPal, ledgers, invoicing), KYC/KYB, Node.js, TypeScript, AWS, GCP, Docker, Kubernetes.
 
