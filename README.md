@@ -1,6 +1,6 @@
 # Fady Naffa
 
-**Senior Staff Engineer · Technical Co-Founder · Ruby on Rails & LLM pipelines** · Amman, Jordan
+**Senior Software Engineer and Tech Lead · Ruby on Rails · Agentic AI and MCP · Security research** · Amman, Jordan
 
 🌐 **Website: [fadynaffa3.github.io](https://fadynaffa3.github.io/)**
 
@@ -8,9 +8,9 @@
 
 ## About
 
-Senior Software Engineer and Technical Co-Founder with 13+ years of experience building and scaling enterprise products. Currently at Toptal, building production LLM pipelines for AI-driven hiring products. Previously at Oyster, Sensor Tower, Contentful, and co-founder of ZenHR. I have led and mentored engineering teams of 10+ at ZenHR, Oyster, and Toptal.
+Senior Software Engineer and Technical Co-Founder with 13+ years of experience building and scaling enterprise products. Currently at Toptal, building agentic AI workflows, MCP servers and production LLM features, and doing security research with AI agents. Previously at Oyster, Sensor Tower, Contentful, and technical co-founder of ZenHR. I have led and mentored engineering teams of 10+ at ZenHR and Oyster.
 
-**Focus areas:** Ruby on Rails, GraphQL, PostgreSQL, Redis, Sidekiq, LLM integrations and AI agents, payments (Stripe, PayPal, ledgers, invoicing), KYC/KYB, Node.js, TypeScript, AWS, GCP, Docker, Kubernetes.
+**Focus areas:** Ruby on Rails, GraphQL, PostgreSQL, Redis, Sidekiq, LLM integrations, AI agents and MCP servers, security research, payments (Stripe, PayPal, ledgers, invoicing), KYC/KYB, Node.js, TypeScript, AWS, GCP, Docker, Kubernetes.
 
 See the [website](https://fadynaffa3.github.io/) for full experience and details.
 
